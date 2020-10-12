@@ -18,10 +18,10 @@
 `func begin <name>`: Starts a function.  
 `func end`: Ends a function  
 `call <function>`: Calls a function.  
-`exit proc with <code>`: Exits the program. (only works on linux x64)
-`push value <object>`: Pushes `object` to the stack.
-`pop value <object>`: Pops a value from the stack into `object`.
-`read <memory space value> into <object>`: Reads memory into `object`.
-`write <object> into <memory space value>`: Writes `object` into memory.
-`variable <name>: <b(yte)|w(ord)|d(word)|q(word)> set to <value>`: Creates a variable `name` with size `bwdq` and value `value`.
-`variable <name>: <b(yte)|w(ord)|d(word)|q(word)>`: Creates a variable `name` with size `bwdq` and an uninitialized value.
+`exit proc with <code>`: Exits the program. (only works on linux x64)  
+`push value <object>`: Pushes `object` to the stack.  
+`pop value <object>`: Pops a value from the stack into `object`.  
+`read <memory space value> into <object>`: Reads memory into `object`.  
+`write <object> into <memory space value>`: Writes `object` into memory.  
+`variable <name>: <b(yte)|w(ord)|d(word)|q(word)> set to <value>`: Creates a variable `name` with size `bwdq` and value `value`.  
+`variable <name>: <b(yte)|w(ord)|d(word)|q(word)>`: Creates a variable `name` with size `bwdq` and an uninitialized value.  
